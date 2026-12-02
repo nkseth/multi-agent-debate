@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+reports/
+.next/
+next-env.d.ts
+tsconfig.tsbuildinfo
